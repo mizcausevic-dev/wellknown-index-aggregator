@@ -1,0 +1,10 @@
+{
+  "tool_card_version": "0.1",
+  "tool": {
+    "server_id": "io.github.acme/billing",
+    "name": "issue_refund",
+    "version": "1.0.0",
+    "mcp_server_uri": "https://mcp.acme.example/billing",
+    "description": "Issue a refund."
+  }
+}

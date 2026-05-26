@@ -1,0 +1,14 @@
+{
+  "agent_card_version": "0.1",
+  "agent": {
+    "id": "acme-support",
+    "name": "ACME Support",
+    "version": "1.2.0",
+    "provider": "ACME",
+    "description": "Support agent."
+  },
+  "capabilities": {
+    "primary_purpose": "answer billing questions",
+    "models_used": [{ "name": "claude-sonnet-4-6" }]
+  }
+}

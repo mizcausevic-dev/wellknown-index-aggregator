@@ -1,0 +1,6 @@
+{
+  "incident_card_version": "0.1",
+  "id": "INC-2026-001",
+  "summary": "Refund tool returned wrong amount for currency-mismatch case.",
+  "references": ["acme-support", "issue_refund", "ghost-doc-id"]
+}
